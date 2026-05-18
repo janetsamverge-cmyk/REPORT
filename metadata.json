@@ -1,0 +1,8 @@
+{
+  "name": "SAMVERGE LogOut",
+  "description": "Internal team accountability platform for logging daily accomplishments and blockers with automated email forwarding to supervisors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
